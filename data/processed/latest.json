@@ -1,19 +1,59 @@
 {
   "metadata": {
-    "processedAt": "2026-12-05T16:49:20.050Z",
+    "processedAt": "2026-12-06T16:49:15.306Z",
     "version": "1.1",
     "year": 2026
   },
   "gunViolenceSummary": {
-    "totalIncidents": 46397,
-    "massShootings": 0,
-    "deaths": 0,
-    "injuries": 0,
-    "stateBreakdown": [],
-    "lastUpdated": "2026-12-05T16:49:19.930Z",
-    "source": "Gun Violence Archive (Live Data)",
-    "methodology": "Real-time data from GVA website scraping",
-    "year": 2026
+    "totalIncidents": 46154,
+    "massShootings": 662,
+    "deaths": 14548,
+    "injuries": 31606,
+    "stateBreakdown": [
+      {
+        "state": "TX",
+        "incidents": 4050
+      },
+      {
+        "state": "CA",
+        "incidents": 3723
+      },
+      {
+        "state": "FL",
+        "incidents": 3306
+      },
+      {
+        "state": "IL",
+        "incidents": 2721
+      },
+      {
+        "state": "PA",
+        "incidents": 2349
+      },
+      {
+        "state": "OH",
+        "incidents": 2137
+      },
+      {
+        "state": "GA",
+        "incidents": 2041
+      },
+      {
+        "state": "NC",
+        "incidents": 1900
+      },
+      {
+        "state": "MI",
+        "incidents": 1794
+      },
+      {
+        "state": "AZ",
+        "incidents": 1688
+      }
+    ],
+    "lastUpdated": "2026-12-06T16:49:15.212Z",
+    "source": "Gun Violence Archive (Estimated)",
+    "methodology": "Estimated based on historical trends"
   },
   "politicalViolenceBreakdown": {
     "rightWingExtremism": 315,
@@ -36,107 +76,158 @@
     ],
     "timeframe": "2026-01-01 to present",
     "methodology": "Incidents classified by perpetrator ideology based on manifesto, social media, and law enforcement reports",
-    "collectedAt": "2026-12-05T16:49:19.930Z"
+    "collectedAt": "2026-12-06T16:49:15.212Z"
   },
   "monthlyTrends": {
     "data": [
       {
         "month": "Jan",
         "year": 2026,
-        "incidents": 3279
+        "incidents": 3428
       },
       {
         "month": "Feb",
         "year": 2026,
-        "incidents": 3872
+        "incidents": 3949
       },
       {
         "month": "Mar",
         "year": 2026,
-        "incidents": 3950
+        "incidents": 4102
       },
       {
         "month": "Apr",
         "year": 2026,
-        "incidents": 4031
+        "incidents": 4250
       },
       {
         "month": "May",
         "year": 2026,
-        "incidents": 3820
+        "incidents": 3814
       },
       {
         "month": "Jun",
         "year": 2026,
-        "incidents": 3973
+        "incidents": 3724
       },
       {
         "month": "Jul",
         "year": 2026,
-        "incidents": 3617
+        "incidents": 3747
       },
       {
         "month": "Aug",
         "year": 2026,
-        "incidents": 3417
+        "incidents": 3051
       },
       {
         "month": "Sep",
         "year": 2026,
-        "incidents": 3204
+        "incidents": 3268
       },
       {
         "month": "Oct",
         "year": 2026,
-        "incidents": 2802
+        "incidents": 2885
       },
       {
         "month": "Nov",
         "year": 2026,
-        "incidents": 2838
+        "incidents": 2949
       },
       {
         "month": "Dec",
         "year": 2026,
-        "incidents": 3413
+        "incidents": 3423
       }
     ],
     "source": "Mock Data (placeholder for time-series scraping)",
-    "collectedAt": "2026-12-05T16:49:19.931Z"
+    "collectedAt": "2026-12-06T16:49:15.213Z"
   },
   "gunViolenceByPolitics": {
     "red": {
-      "incidents": 0,
-      "population": 0,
-      "rate": null
+      "incidents": 9493,
+      "population": 64899962,
+      "rate": 14.627127208487426
     },
     "blue": {
-      "incidents": 0,
-      "population": 0,
-      "rate": null
+      "incidents": 8238,
+      "population": 61623025,
+      "rate": 13.368379757403991
     },
     "swing": {
-      "incidents": 0,
-      "population": 0,
-      "rate": null
+      "incidents": 7978,
+      "population": 42079572,
+      "rate": 18.95931831245812
     }
   },
-  "gunLawCorrelation": [],
+  "gunLawCorrelation": [
+    {
+      "state": "TX",
+      "lawScore": 20,
+      "violenceRate": 13.277251534186416
+    },
+    {
+      "state": "CA",
+      "lawScore": 85,
+      "violenceRate": 9.554681276697385
+    },
+    {
+      "state": "FL",
+      "lawScore": 32,
+      "violenceRate": 14.62137925159944
+    },
+    {
+      "state": "IL",
+      "lawScore": 65,
+      "violenceRate": 21.56003876528249
+    },
+    {
+      "state": "PA",
+      "lawScore": 38,
+      "violenceRate": 18.108221949909375
+    },
+    {
+      "state": "OH",
+      "lawScore": 28,
+      "violenceRate": 18.13178165330116
+    },
+    {
+      "state": "GA",
+      "lawScore": 22,
+      "violenceRate": 18.70267746101028
+    },
+    {
+      "state": "NC",
+      "lawScore": 35,
+      "violenceRate": 17.53496911215191
+    },
+    {
+      "state": "MI",
+      "lawScore": 40,
+      "violenceRate": 17.87340191711663
+    },
+    {
+      "state": "AZ",
+      "lawScore": 25,
+      "violenceRate": 22.937285141300062
+    }
+  ],
   "massShootingsByPolitics": {
     "red": {
       "incidents": 0,
-      "population": 0,
-      "massShootings": 0
+      "population": 64899962,
+      "massShootings": 244
     },
     "blue": {
       "incidents": 0,
-      "population": 0,
-      "massShootings": 0
+      "population": 61623025,
+      "massShootings": 212
     },
     "swing": {
       "incidents": 0,
-      "population": 0,
-      "massShootings": 0
+      "population": 42079572,
+      "massShootings": 205
     }
   }
 }
