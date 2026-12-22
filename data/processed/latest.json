@@ -1,16 +1,16 @@
 {
   "metadata": {
-    "processedAt": "2026-12-21T17:35:12.974Z",
+    "processedAt": "2026-12-22T15:34:01.434Z",
     "version": "1.1",
     "year": 2026
   },
   "gunViolenceSummary": {
-    "totalIncidents": 48594,
+    "totalIncidents": 48719,
     "massShootings": 0,
     "deaths": 0,
     "injuries": 0,
     "stateBreakdown": [],
-    "lastUpdated": "2026-12-21T17:35:12.865Z",
+    "lastUpdated": "2026-12-22T15:34:01.381Z",
     "source": "Gun Violence Archive (Live Data)",
     "methodology": "Real-time data from GVA website scraping",
     "year": 2026
@@ -36,73 +36,73 @@
     ],
     "timeframe": "2026-01-01 to present",
     "methodology": "Incidents classified by perpetrator ideology based on manifesto, social media, and law enforcement reports",
-    "collectedAt": "2026-12-21T17:35:12.865Z"
+    "collectedAt": "2026-12-22T15:34:01.382Z"
   },
   "monthlyTrends": {
     "data": [
       {
         "month": "Jan",
         "year": 2026,
-        "incidents": 3460
+        "incidents": 3503
       },
       {
         "month": "Feb",
         "year": 2026,
-        "incidents": 3665
+        "incidents": 3644
       },
       {
         "month": "Mar",
         "year": 2026,
-        "incidents": 3864
+        "incidents": 3808
       },
       {
         "month": "Apr",
         "year": 2026,
-        "incidents": 3957
+        "incidents": 3972
       },
       {
         "month": "May",
         "year": 2026,
-        "incidents": 3766
+        "incidents": 4116
       },
       {
         "month": "Jun",
         "year": 2026,
-        "incidents": 3968
+        "incidents": 3792
       },
       {
         "month": "Jul",
         "year": 2026,
-        "incidents": 3709
+        "incidents": 3474
       },
       {
         "month": "Aug",
         "year": 2026,
-        "incidents": 3377
+        "incidents": 3314
       },
       {
         "month": "Sep",
         "year": 2026,
-        "incidents": 2841
+        "incidents": 3006
       },
       {
         "month": "Oct",
         "year": 2026,
-        "incidents": 2822
+        "incidents": 2752
       },
       {
         "month": "Nov",
         "year": 2026,
-        "incidents": 2841
+        "incidents": 3296
       },
       {
         "month": "Dec",
         "year": 2026,
-        "incidents": 3267
+        "incidents": 3492
       }
     ],
     "source": "Mock Data (placeholder for time-series scraping)",
-    "collectedAt": "2026-12-21T17:35:12.865Z"
+    "collectedAt": "2026-12-22T15:34:01.382Z"
   },
   "gunViolenceByPolitics": {
     "red": {
