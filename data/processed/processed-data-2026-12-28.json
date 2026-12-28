@@ -1,0 +1,233 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-28T18:34:43.108Z",
+    "version": "1.1",
+    "year": 2026
+  },
+  "gunViolenceSummary": {
+    "totalIncidents": 49149,
+    "massShootings": 705,
+    "deaths": 15492,
+    "injuries": 33657,
+    "stateBreakdown": [
+      {
+        "state": "TX",
+        "incidents": 4313
+      },
+      {
+        "state": "CA",
+        "incidents": 3964
+      },
+      {
+        "state": "FL",
+        "incidents": 3520
+      },
+      {
+        "state": "IL",
+        "incidents": 2898
+      },
+      {
+        "state": "PA",
+        "incidents": 2501
+      },
+      {
+        "state": "OH",
+        "incidents": 2275
+      },
+      {
+        "state": "GA",
+        "incidents": 2173
+      },
+      {
+        "state": "NC",
+        "incidents": 2024
+      },
+      {
+        "state": "MI",
+        "incidents": 1911
+      },
+      {
+        "state": "AZ",
+        "incidents": 1798
+      }
+    ],
+    "lastUpdated": "2026-12-28T18:34:42.960Z",
+    "source": "Gun Violence Archive (Estimated)",
+    "methodology": "Estimated based on historical trends"
+  },
+  "politicalViolenceBreakdown": {
+    "rightWingExtremism": 315,
+    "leftWingExtremism": 47,
+    "islamistExtremism": 34,
+    "otherIdeology": 23,
+    "breakdown": {
+      "whiteSupremacist": 187,
+      "antiGovernment": 89,
+      "neoNazi": 39,
+      "antifa": 23,
+      "ecoTerrorism": 8,
+      "other": 44
+    },
+    "sources": [
+      "Center for Strategic & International Studies",
+      "Anti-Defamation League",
+      "FBI Domestic Terrorism reports",
+      "Academic research compilation"
+    ],
+    "timeframe": "2026-01-01 to present",
+    "methodology": "Incidents classified by perpetrator ideology based on manifesto, social media, and law enforcement reports",
+    "collectedAt": "2026-12-28T18:34:42.960Z"
+  },
+  "monthlyTrends": {
+    "data": [
+      {
+        "month": "Jan",
+        "year": 2026,
+        "incidents": 3538
+      },
+      {
+        "month": "Feb",
+        "year": 2026,
+        "incidents": 3734
+      },
+      {
+        "month": "Mar",
+        "year": 2026,
+        "incidents": 4023
+      },
+      {
+        "month": "Apr",
+        "year": 2026,
+        "incidents": 4205
+      },
+      {
+        "month": "May",
+        "year": 2026,
+        "incidents": 3880
+      },
+      {
+        "month": "Jun",
+        "year": 2026,
+        "incidents": 3705
+      },
+      {
+        "month": "Jul",
+        "year": 2026,
+        "incidents": 3710
+      },
+      {
+        "month": "Aug",
+        "year": 2026,
+        "incidents": 3097
+      },
+      {
+        "month": "Sep",
+        "year": 2026,
+        "incidents": 3140
+      },
+      {
+        "month": "Oct",
+        "year": 2026,
+        "incidents": 2945
+      },
+      {
+        "month": "Nov",
+        "year": 2026,
+        "incidents": 3280
+      },
+      {
+        "month": "Dec",
+        "year": 2026,
+        "incidents": 3353
+      }
+    ],
+    "source": "Mock Data (placeholder for time-series scraping)",
+    "collectedAt": "2026-12-28T18:34:42.960Z"
+  },
+  "gunViolenceByPolitics": {
+    "red": {
+      "incidents": 10108,
+      "population": 64899962,
+      "rate": 15.574739473653311
+    },
+    "blue": {
+      "incidents": 8773,
+      "population": 61623025,
+      "rate": 14.23656173970687
+    },
+    "swing": {
+      "incidents": 8496,
+      "population": 42079572,
+      "rate": 20.19031942625272
+    }
+  },
+  "gunLawCorrelation": [
+    {
+      "state": "TX",
+      "lawScore": 20,
+      "violenceRate": 14.139453300480495
+    },
+    {
+      "state": "CA",
+      "lawScore": 85,
+      "violenceRate": 10.173181998610914
+    },
+    {
+      "state": "FL",
+      "lawScore": 32,
+      "violenceRate": 15.567832717976415
+    },
+    {
+      "state": "IL",
+      "lawScore": 65,
+      "violenceRate": 22.962510967213763
+    },
+    {
+      "state": "PA",
+      "lawScore": 38,
+      "violenceRate": 19.279975775531437
+    },
+    {
+      "state": "OH",
+      "lawScore": 28,
+      "violenceRate": 19.30266881668701
+    },
+    {
+      "state": "GA",
+      "lawScore": 22,
+      "violenceRate": 19.91225777695999
+    },
+    {
+      "state": "NC",
+      "lawScore": 35,
+      "violenceRate": 18.679356569997612
+    },
+    {
+      "state": "MI",
+      "lawScore": 40,
+      "violenceRate": 19.039058563885106
+    },
+    {
+      "state": "AZ",
+      "lawScore": 25,
+      "violenceRate": 24.432013438422697
+    }
+  ],
+  "massShootingsByPolitics": {
+    "red": {
+      "incidents": 0,
+      "population": 64899962,
+      "massShootings": 260
+    },
+    "blue": {
+      "incidents": 0,
+      "population": 61623025,
+      "massShootings": 226
+    },
+    "swing": {
+      "incidents": 0,
+      "population": 42079572,
+      "massShootings": 219
+    }
+  }
+}
