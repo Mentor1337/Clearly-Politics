@@ -1,0 +1,142 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-29T16:13:26.044Z",
+    "version": "1.1",
+    "year": 2026
+  },
+  "gunViolenceSummary": {
+    "totalIncidents": 49682,
+    "massShootings": 0,
+    "deaths": 0,
+    "injuries": 0,
+    "stateBreakdown": [],
+    "lastUpdated": "2026-12-29T16:13:26.002Z",
+    "source": "Gun Violence Archive (Live Data)",
+    "methodology": "Real-time data from GVA website scraping",
+    "year": 2026
+  },
+  "politicalViolenceBreakdown": {
+    "rightWingExtremism": 315,
+    "leftWingExtremism": 47,
+    "islamistExtremism": 34,
+    "otherIdeology": 23,
+    "breakdown": {
+      "whiteSupremacist": 187,
+      "antiGovernment": 89,
+      "neoNazi": 39,
+      "antifa": 23,
+      "ecoTerrorism": 8,
+      "other": 44
+    },
+    "sources": [
+      "Center for Strategic & International Studies",
+      "Anti-Defamation League",
+      "FBI Domestic Terrorism reports",
+      "Academic research compilation"
+    ],
+    "timeframe": "2026-01-01 to present",
+    "methodology": "Incidents classified by perpetrator ideology based on manifesto, social media, and law enforcement reports",
+    "collectedAt": "2026-12-29T16:13:26.002Z"
+  },
+  "monthlyTrends": {
+    "data": [
+      {
+        "month": "Jan",
+        "year": 2026,
+        "incidents": 3586
+      },
+      {
+        "month": "Feb",
+        "year": 2026,
+        "incidents": 3537
+      },
+      {
+        "month": "Mar",
+        "year": 2026,
+        "incidents": 4157
+      },
+      {
+        "month": "Apr",
+        "year": 2026,
+        "incidents": 4104
+      },
+      {
+        "month": "May",
+        "year": 2026,
+        "incidents": 4147
+      },
+      {
+        "month": "Jun",
+        "year": 2026,
+        "incidents": 3984
+      },
+      {
+        "month": "Jul",
+        "year": 2026,
+        "incidents": 3716
+      },
+      {
+        "month": "Aug",
+        "year": 2026,
+        "incidents": 3119
+      },
+      {
+        "month": "Sep",
+        "year": 2026,
+        "incidents": 2906
+      },
+      {
+        "month": "Oct",
+        "year": 2026,
+        "incidents": 3114
+      },
+      {
+        "month": "Nov",
+        "year": 2026,
+        "incidents": 3151
+      },
+      {
+        "month": "Dec",
+        "year": 2026,
+        "incidents": 3404
+      }
+    ],
+    "source": "Mock Data (placeholder for time-series scraping)",
+    "collectedAt": "2026-12-29T16:13:26.003Z"
+  },
+  "gunViolenceByPolitics": {
+    "red": {
+      "incidents": 0,
+      "population": 0,
+      "rate": null
+    },
+    "blue": {
+      "incidents": 0,
+      "population": 0,
+      "rate": null
+    },
+    "swing": {
+      "incidents": 0,
+      "population": 0,
+      "rate": null
+    }
+  },
+  "gunLawCorrelation": [],
+  "massShootingsByPolitics": {
+    "red": {
+      "incidents": 0,
+      "population": 0,
+      "massShootings": 0
+    },
+    "blue": {
+      "incidents": 0,
+      "population": 0,
+      "massShootings": 0
+    },
+    "swing": {
+      "incidents": 0,
+      "population": 0,
+      "massShootings": 0
+    }
+  }
+}
